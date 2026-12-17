@@ -1,0 +1,4 @@
+// Intentionally malformed Quake map fixture
+{
+"classname" "worldspawn
+( invalid brush line without closing braces
